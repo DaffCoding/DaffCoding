@@ -26,26 +26,6 @@ creating dependable, thoughtful software.
   DOM manipulation, application logic
 - **Principles:** Accessibility, usability, maintainability
 
-## 🚀 Featured Projects
-
-### PomoDaff
-A browser-based productivity application designed to
-support focused study sessions and time management.
-
-*Status: In development.*
-
-### Developer Portfolio
-A personal website showcasing my projects, technical
-skills, and professional experience.
-
-*Status: V2 in development.*
-
-### DaffCoding Inn
-A JRPG-inspired productivity dashboard for reflection,
-focus, and personal check-ins.
-
-*Status: Planning.*
-
 ## 📚 Currently Learning
 
 Strengthening JavaScript fundamentals through 100Devs,
