@@ -7,7 +7,8 @@
 I'm a front-end developer building accessible, responsive,
 and user-centered web applications. My background in
 healthcare and technical support shapes my approach to
-creating dependable, thoughtful software.
+creating dependable, thoughtful software. I'm also working 
+with local businesses building sites for clients.
 
 > **My mission:** Build technology that helps the next
 > person breathe a little easier.
@@ -21,16 +22,15 @@ creating dependable, thoughtful software.
 ## 🛠️ Technical Skills
 
 - **Core:** HTML5, CSS3, JavaScript
-- **Tools:** Git, GitHub, VS Code
-- **Development:** Semantic HTML, responsive design,
-  DOM manipulation, application logic
+- **Tools:** Git, VS Code
+- **Development:** Semantics, Responsive Design,
+  DOM manipulation, plans for Android Studio.
 - **Principles:** Accessibility, usability, maintainability
 
 ## 📚 Currently Learning
 
 Strengthening JavaScript fundamentals through 100Devs,
-CodeWars, and hands-on application development while
-progressing toward full-stack engineering.
+CodeWars, and Codecademy.
 
 ---
 
