@@ -1,38 +1,33 @@
 # Hey, I'm Mario 👋
 
-**DaffCoding · Front-End Developer · Boston, MA**
+**Front-End Developer · Boston, MA**
 
-*For Those Who Come After.*
+I build accessible, responsive web experiences
+with an emphasis on usability and reliability.
 
-I'm a front-end developer building accessible, responsive,
-and user-centered web applications. My background in
-healthcare and technical support shapes my approach to
-creating dependable, thoughtful software. I'm also working 
-with local businesses building sites for clients.
+My background in healthcare operations, technical
+support, and freelance web development shapes how
+I approach problems and the people I build for.
 
-> **My mission:** Build technology that helps the next
-> person breathe a little easier.
+> My mission is to build technology that helps
+> the next person breathe a little easier.
 
 [Portfolio](https://mariogarcia-dev.netlify.app/) ·
-[LinkedIn](https://www.linkedin.com/in/mariogarcia-dev/) ·
-[Email](mailto:DaffCoding@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mariogarcia-dev/)
+
+## Technical Skills
+
+- HTML, CSS, JavaScript
+- Responsive Design, Flexbox, CSS Grid
+- Semantic HTML and Web Accessibility
+- Git, GitHub, VS Code
+
+## Currently Learning
+
+Strengthening my JavaScript fundamentals,
+application development, and testing practices
+through 100Devs and independent projects.
 
 ---
 
-## 🛠️ Technical Skills
-
-- **Core:** HTML5, CSS3, JavaScript
-- **Tools:** Git, VS Code
-- **Development:** Semantics, Responsive Design,
-  DOM manipulation, plans for Android Studio.
-- **Principles:** Accessibility, usability, maintainability
-
-## 📚 Currently Learning
-
-Strengthening JavaScript fundamentals through 100Devs,
-CodeWars, and Codecademy.
-
----
-
-*Building with purpose. Learning with curiosity.
-Developing with empathy.*
+*For Those Who Come After.*
